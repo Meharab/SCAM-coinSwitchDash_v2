@@ -1,5 +1,5 @@
 
-# Marketplace MVP v1 Platform
+# Marketplace MVP version 2 Platform
 
 A fast, scalable crypto Marketplace platform built with **Next.js** and powered by **wagmi** for seamless Web3 integration.
 
