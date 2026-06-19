@@ -1,14 +1,29 @@
 
 # DEX  MVP version 2 Platform
 
-A fast, scalable crypto DEX platform built with **Next.js** and powered by **wagmi** for seamless Web3 integration.
+DEX MVP (Minimum Viable Product) is a decentralized exchange platform that enables users to swap cryptocurrency tokens directly from their wallets without relying on a centralized intermediary. The platform provides secure, non-custodial trading through smart contracts and liquidity pools. Modern DEX MVPs typically include wallet connectivity, token swapping, liquidity management, and basic analytics.
+
 
 ## 🚀 Features
 
-- Crypto wallet connection with wagmi
-- Token charts and market data
-- Fully responsive and mobile-friendly UI
-- Optimized for performance and scalability
+
+- Core Features
+Wallet Connection (MetaMask, WalletConnect)
+Token Swapping
+Liquidity Pool Management
+Add / Remove Liquidity
+Real-Time Price Quotes
+Slippage Protection
+Transaction History
+Multi-Chain Support
+Responsive UI
+
+-Admin Features
+Manage Supported Tokens
+Manage Liquidity Pools
+Platform Analytics Dashboard
+Fee Configuration
+User Activity Monitoring
 
 ## 💻 Tech Stack
 
