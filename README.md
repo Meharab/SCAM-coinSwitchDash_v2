@@ -1,7 +1,7 @@
 
-# Marketplace MVP version 2 Platform
+# DEX  MVP version 2 Platform
 
-A fast, scalable crypto Marketplace platform built with **Next.js** and powered by **wagmi** for seamless Web3 integration.
+A fast, scalable crypto DEX platform built with **Next.js** and powered by **wagmi** for seamless Web3 integration.
 
 ## 🚀 Features
 
