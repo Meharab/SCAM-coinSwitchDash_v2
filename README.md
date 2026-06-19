@@ -40,10 +40,49 @@ User Activity Monitoring
 
 ## 💻 Tech Stack
 
-- **Framework:** Next.js
-- **Web3 Integration:** wagmi, viem
-- **Styling:** Tailwind CSS
+- Technology Stack
+  
+ **Frontend:**
+ React.js / Next.js
+ 
+ TypeScript
+ 
+ Web3.js / Ethers.js
+ 
+ Tailwind CSS
+ 
+ **Backend:**
+ 
+ Node.js
+ 
+ Express.js
+ 
+ PostgreSQL / MongoDB
+ 
+ Redis Cache
+ 
+ **Blockchain:**
+ 
+ Solidity Smart Contracts
+ 
+ Ethereum
+ 
+ Binance Smart Chain
+ 
+ Polygon
+ 
+ Arbitrum
 
+ **Infra:**
+ 
+ Docker
+ 
+ Nginx
+ 
+ AWS / DigitalOcean
+ 
+ GitHub Actions CI/CD
+ 
 ## 📦 Getting Started
 
 Clone the repo and install dependencies:
