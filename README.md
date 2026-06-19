@@ -6,7 +6,6 @@ DEX MVP (Minimum Viable Product) is a decentralized exchange platform that enabl
 
 ## 🚀 Features
 
-
 - Core Features
 Wallet Connection (MetaMask, WalletConnect)
 Token Swapping
@@ -18,7 +17,7 @@ Transaction History
 Multi-Chain Support
 Responsive UI
 
--Admin Features
+- Admin Features
 Manage Supported Tokens
 Manage Liquidity Pools
 Platform Analytics Dashboard
