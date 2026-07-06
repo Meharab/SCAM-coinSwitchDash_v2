@@ -1,7 +1,7 @@
 
-# DEX  MVP version 2 Platform
+# DecentraShield  MVP version 1 Platform
 
-DEX MVP (Minimum Viable Product) is a decentralized exchange platform that enables users to swap cryptocurrency tokens directly from their wallets without relying on a centralized intermediary. The platform provides secure, non-custodial trading through smart contracts and liquidity pools. Modern DEX MVPs typically include wallet connectivity, token swapping, liquidity management, and basic analytics.
+DecentraShield MVP (Minimum Viable Product) is a decentralized exchange platform that enables users to swap cryptocurrency tokens directly from their wallets without relying on a centralized intermediary. The platform provides secure, non-custodial trading through smart contracts and liquidity pools. Modern DEX MVPs typically include wallet connectivity, token swapping, liquidity management, and basic analytics.
 
 
 ## 🚀 Features
@@ -88,8 +88,8 @@ User Activity Monitoring
 Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/NovachainTech/Market_MVP_v1.git
-cd Market_MVP_v1
+git clone https://github.com/DecentraShield/DecentraShield_v1.git
+cd DecentraShield_v1
 npm install
 ```
 
@@ -117,7 +117,7 @@ Open `http://localhost:3000` to view the app.
 Create a `.env.local` file based on the example below:
 
 ```env
-NEXT_PUBLIC_PROJECT_NAME=Market_MVP_v1
+NEXT_PUBLIC_PROJECT_NAME=DecentraShield_v1
 NEXT_PUBLIC_API_URL=https://api.example.com
 ```
 
