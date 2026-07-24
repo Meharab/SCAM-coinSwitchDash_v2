@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CoinSwitch Design System - Dark theme with teal accent */
+
+
+
+@layer base {
+  :root {
+    /* CoinSwitch Dark Theme */
+    --background: 218 50% 8%;
+    --foreground: 0 0% 100%;
+
+    --card: 218 45% 12%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 218 45% 12%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Teal/Emerald accent */
+    --primary: 160 100% 41%;
+    --primary-foreground: 218 50% 8%;
+
+    --secondary: 218 40% 18%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 218 35% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 160 100% 41%;
+    --accent-foreground: 218 50% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 218 30% 22%;
+    --input: 218 30% 22%;
+    --ring: 160 100% 41%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: linear-gradient(135deg, hsl(218 50% 8%) 0%, hsl(218 60% 12%) 50%, hsl(218 50% 8%) 100%);
+    position: relative;
+  }
+
+  .hero-gradient::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100%;
+    background: radial-gradient(ellipse at 70% 30%, hsl(160 100% 41% / 0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .card-glow {
+    box-shadow: 0 8px 32px hsl(0 0% 0% / 0.4);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, hsl(160 100% 50%) 0%, hsl(160 100% 41%) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-primary-glow {
+    box-shadow: 0 0 40px hsl(160 100% 41% / 0.3);
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary-glow:hover {
+    box-shadow: 0 0 60px hsl(160 100% 41% / 0.5);
+    transform: translateY(-2px);
+  }
+
+  .phone-mockup {
+    filter: drop-shadow(0 25px 50px hsl(0 0% 0% / 0.5));
+  }
+
+  .floating-animation {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-fadeInUp {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { 
+      opacity: 1; 
+    }
+    50% { 
+      opacity: 0.7; 
+    }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .stat-card {
+    @apply bg-card rounded-2xl p-6 border border-border transition-all duration-300;
+  }
+
+  .stat-card:hover {
+    @apply border-primary/30;
+    box-shadow: 0 0 30px hsl(160 100% 41% / 0.1);
+  }
+
+  .feature-card {
+    @apply bg-gradient-to-b from-card to-background rounded-3xl p-8 border border-border;
+  }
+
+  .coin-icon {
+    @apply w-12 h-12 rounded-full flex items-center justify-center;
+  }
+}
+
+@layer utilities {
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 5px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary));
+  }
+}
